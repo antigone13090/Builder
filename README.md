@@ -1,27 +1,14 @@
-# Pattern Builder – Construction d'objets complexes (Sandwich)
+# builder — Design Pattern (Head First)
 
-## Objectif
-Le **pattern Builder** sert à **construire un objet complexe étape par étape** tout en gardant une API lisible.
-Tu évites :
-- les constructeurs à 10 paramètres,
-- les `new ...` illisibles,
-- les objets incohérents (champs manquants, ordre de construction non respecté).
-
-## Démo de ce dépôt
-On construit un **Sandwich** via un `Sandwich.Builder` :
-- pain (obligatoire)
-- viande (optionnel)
-- fromage (optionnel)
-- légumes (optionnel, répétable)
-- sauces (optionnel, répétable)
-- taille (optionnel)
-
-## Lancer
+## Run
 ```bash
-./gradlew run
+./gradlew clean run
 ```
 
-## Fichiers
-- `Sandwich.java` : l’objet final + builder interne
-- `BuilderTestDrive.java` : démos de construction
-- `docs/BUILDER.md` : explication détaillée (FR)
+## Structure
+- `src/main/java/` : code Java
+- `docs/` : documentation
+
+## Documentation FR
+- `docs/EXPLICATION_FR.md`
+
